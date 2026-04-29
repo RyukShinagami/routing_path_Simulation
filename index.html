@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Waste Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Smart Waste Management System</h1>
+            <p>IoT Sensor Telemetry & Predictive Pathfinding</p>
+        </header>
+
+        <div class="main-content">
+            <div class="panel map-panel">
+                <canvas id="city-map"></canvas>
+                <div class="map-overlay">
+                    <div class="status-indicator">
+                        <span class="dot" id="system-status"></span>
+                        <span id="status-text">System Monitoring Bins...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel control-panel">
+                <div class="metrics-card">
+                    <h3>Fleet Operations</h3>
+                    <div class="metric">
+                        <span>Total Bins:</span>
+                        <strong id="total-bins">15</strong>
+                    </div>
+                    <div class="metric">
+                        <span>Overflow Alerts (Critical):</span>
+                        <strong id="critical-bins" class="text-danger">0</strong>
+                    </div>
+                </div>
+
+                <div class="metrics-card">
+                    <h3>Simulation Controls</h3>
+                    <div class="controls-group">
+                        <button id="btn-dispatch" class="btn primary">DISPATCH AI TRUCK</button>
+                        <button id="btn-reset" class="btn secondary">RESET MAP</button>
+                    </div>
+                </div>
+
+                <div class="metrics-card performance-metrics">
+                    <h3>AI Route Optimization Metrics</h3>
+                    <div class="metric">
+                        <span>Static Route Distance:</span>
+                        <strong id="static-dist">1200 km</strong>
+                    </div>
+                    <div class="metric">
+                        <span>AI Route Distance:</span>
+                        <strong id="ai-dist" class="text-success">0 km</strong>
+                    </div>
+                    <div class="metric">
+                        <span>Fuel Saved:</span>
+                        <strong id="fuel-saved" class="text-success">0%</strong>
+                    </div>
+                </div>
+                
+                <div class="log-container">
+                    <h3>System Logs</h3>
+                    <ul id="system-logs">
+                        <li>System initialized.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
